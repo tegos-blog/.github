@@ -52,6 +52,7 @@ Each post is its own repo. Prose in `1-article.md`, runnable code when it helps,
 
 ### PHP language
 - [PHP 8.5 Pipe Operator (`|>`) - Is It Worth Using?](https://dev.to/tegos/php-85-pipe-operator-is-it-worth-using-4gig)
+- [PHP Pipe Operator, One Year Later: What PHP 8.6 Fixed](https://dev.to/tegos/php-pipe-operator-one-year-later-what-php-86-fixed-2ki0)
 - [PHP Generics Already Exist: They're Just Hidden in PHPDoc](https://dev.to/tegos/php-generics-already-exist-theyre-just-hidden-in-phpdoc-2l0c)
 - [Why I Avoid PHP Traits (And What I Use Instead)](https://dev.to/tegos/why-i-avoid-php-traits-and-what-i-use-instead-1288)
 - [PHP Enums Are Not Your Bottleneck (Here's Proof)](https://dev.to/tegos/php-enums-are-not-your-bottleneck-heres-proof-1887)
@@ -116,6 +117,7 @@ Each post is its own repo. Prose in `1-article.md`, runnable code when it helps,
 
 ### PHP language
 
+- 2026-12 - [PHP Pipe Operator, One Year Later: What PHP 8.6 Fixed](https://dev.to/tegos/php-pipe-operator-one-year-later-what-php-86-fixed-2ki0) - [source](https://github.com/tegos-blog/article-pipe-operator-year-later)
 - 2026-06 - [PHP Generics Already Exist: They're Just Hidden in PHPDoc](https://dev.to/tegos/php-generics-already-exist-theyre-just-hidden-in-phpdoc-2l0c) - [source](https://github.com/tegos-blog/article-php-generics-rfc)
 - 2026-03 - [PHP Enums Are Not Your Bottleneck (Here's Proof)](https://dev.to/tegos/php-enums-are-not-your-bottleneck-heres-proof-1887) - [source](https://github.com/tegos-blog/article-php-enums-are-not-your-bottleneck-here-s-proof)
 - 2026-02 - [Why I Avoid PHP Traits (And What I Use Instead)](https://dev.to/tegos/why-i-avoid-php-traits-and-what-i-use-instead-1288) - [source](https://github.com/tegos-blog/article-why-i-avoid-php-traits)
