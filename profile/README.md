@@ -3,7 +3,7 @@
 I'm a Laravel/PHP backend engineer. I write about the gotchas, perf cliffs, and quiet design choices production teaches you. The stuff framework docs skip.
 
 - Articles: [dev.to/tegos](https://dev.to/tegos)
-- LinkedIn: [linkedin.com/in/tegos](https://www.linkedin.com/in/tegos)
+- LinkedIn: [linkedin.com/in/ivan-mykhavko](https://www.linkedin.com/in/ivan-mykhavko/)
 - Personal GitHub: [github.com/tegos](https://github.com/tegos)
 
 Each post is its own repo. Prose in `1-article.md`, runnable code when it helps, MIT.
