@@ -40,6 +40,7 @@ Each post is its own repo. Prose in `1-article.md`, runnable code when it helps,
 - [Laravel Validation `after()` - After What, Exactly?](https://dev.to/tegos/laravel-validation-after-after-what-exactly-28fa)
 
 ### Security
+- [Backporting the Laravel TrimStrings DoS Fix to Laravel 11](https://dev.to/tegos/backporting-the-laravel-trimstrings-dos-fix-to-laravel-11-4hm2)
 - [`hash_equals('', '')` Is true: When an Empty Config Opens Basic Auth](https://dev.to/tegos/hashequals-is-true-when-an-empty-config-opens-basic-auth-34c6)
 - [bcrypt and Laravel: 72 Bytes, Not 72 Characters](https://dev.to/tegos/bcrypt-and-laravel-72-bytes-not-72-characters-3jb1)
 - [Composer Update Is Not Safe Anymore](https://dev.to/tegos/composer-update-is-not-safe-anymore-2bcf)
@@ -104,6 +105,7 @@ Each post is its own repo. Prose in `1-article.md`, runnable code when it helps,
 
 ### Security
 
+- 2026-12 - [Backporting the Laravel TrimStrings DoS Fix to Laravel 11](https://dev.to/tegos/backporting-the-laravel-trimstrings-dos-fix-to-laravel-11-4hm2) - [source](https://github.com/tegos-blog/article-laravel-11-trimstrings)
 - 2026-08 - [`hash_equals('', '')` Is true: When an Empty Config Opens Basic Auth](https://dev.to/tegos/hashequals-is-true-when-an-empty-config-opens-basic-auth-34c6) - [source](https://github.com/tegos-blog/article-hash-equals-empty)
 - 2026-06 - [bcrypt and Laravel: 72 Bytes, Not 72 Characters](https://dev.to/tegos/bcrypt-and-laravel-72-bytes-not-72-characters-3jb1) - [source](https://github.com/tegos-blog/article-bcrypt-laravel-password-bytes)
 - 2026-06 - [Composer Update Is Not Safe Anymore](https://dev.to/tegos/composer-update-is-not-safe-anymore-2bcf) - [source](https://github.com/tegos-blog/article-safe-composer-update)
