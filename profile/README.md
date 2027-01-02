@@ -59,6 +59,7 @@ Each post is its own repo. Prose in `1-article.md`, runnable code when it helps,
 - [PHP Enums Are Not Your Bottleneck (Here's Proof)](https://dev.to/tegos/php-enums-are-not-your-bottleneck-heres-proof-1887)
 
 ### Architecture / patterns
+- [Laravel's array Rule Doesn't Check the Shape You Think](https://dev.to/tegos/laravels-array-rule-doesnt-check-the-shape-you-think-11em)
 - [HTTP QUERY in Laravel: The Cart Reads We Moved to POST](https://dev.to/tegos/http-query-in-laravel-the-cart-reads-we-moved-to-post-16mi)
 - [`app()` Is Not Dependency Injection: 18 Calls Down to Zero](https://dev.to/tegos/app-is-not-dependency-injection-18-calls-down-to-zero-k90)
 - [Laravel Actions and Services](https://dev.to/tegos/laravel-actions-and-services-360d)
@@ -127,6 +128,7 @@ Each post is its own repo. Prose in `1-article.md`, runnable code when it helps,
 
 ### Architecture / patterns
 
+- 2027-01 - [Laravel's array Rule Doesn't Check the Shape You Think](https://dev.to/tegos/laravels-array-rule-doesnt-check-the-shape-you-think-11em) - [source](https://github.com/tegos-blog/article-laravel-array-rule)
 - 2026-11 - [HTTP QUERY in Laravel: The Cart Reads We Moved to POST](https://dev.to/tegos/http-query-in-laravel-the-cart-reads-we-moved-to-post-16mi) - [source](https://github.com/tegos-blog/article-http-query-method)
 - 2026-11 - [Laravel RateLimited Jobs: Waiting in Line Burns Your $tries](https://dev.to/tegos/laravel-ratelimited-jobs-waiting-in-line-burns-your-tries-4kfh) - [source](https://github.com/tegos-blog/article-ratelimited-tries)
 - 2026-10 - [app() Is Not Dependency Injection: 18 Calls Down to Zero](https://dev.to/tegos/app-is-not-dependency-injection-18-calls-down-to-zero-k90) - [source](https://github.com/tegos-blog/article-app-is-not-di)
